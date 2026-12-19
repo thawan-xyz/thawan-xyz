@@ -10,4 +10,4 @@ Computer Science undergraduate at the Center of Informatics, Federal University 
 
 ## Technologies
 
-<img src="assets/c.svg" height="42" alt="C"> <img src="assets/csharp.svg" height="42" alt="C#"> <img src="assets/cpp.svg" height="42" alt="C++"> <img src="assets/git.svg" height="42" alt="Git"> <img src="assets/lean.svg" height="42" alt="Lean"> <img src="assets/python.svg" height="42" alt="Python"> <img src="assets/rust.svg" height="42" alt="Rust">
+<img src="assets/c.svg" height="42" alt="C"> <img src="assets/cpp.svg" height="42" alt="C++"> <img src="assets/csharp.svg" height="42" alt="C#"> <img src="assets/git.svg" height="42" alt="Git"> <img src="assets/lean.svg" height="42" alt="Lean"> <img src="assets/python.svg" height="42" alt="Python"> <img src="assets/rust.svg" height="42" alt="Rust">
